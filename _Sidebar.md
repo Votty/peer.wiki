@@ -1,3 +1,3 @@
-### [Home](home)
-### API Documentation
+#### [Home](home)
+#### API Documentation
 + [Get Vote Information](Get-Vote-Information)
