@@ -2,10 +2,10 @@
 `/get/voteInfo`
 
 ## Query
-|Key|Value|
-|:-:|:----|
-|inviteCode|256bit hashed HEX code|
-|voteCode|256bit hashed HEX code|
+|Key|Value|Description|
+|:-:|:----|:----------|
+|inc|256bit hashed HEX code|Invitation ID Code|
+|voc|256bit hashed HEX code|Vote ID Code|
 
 ## Response
 |Code|Description|
