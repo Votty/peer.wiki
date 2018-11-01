@@ -17,6 +17,7 @@
 
 ### `200` Data
 Data is provided with Base-64 encoded JSON object.
+
 |Key|Type|Description|
 |:-:|:---|:----------|
 |title|`string`|Vote title|
