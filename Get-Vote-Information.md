@@ -1,5 +1,5 @@
 ## URI
-`/get/voteInfo`
+`/get/voteInfo` (POST)  
 
 ## Query
 |Key|Value|Description|
