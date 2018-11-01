@@ -1,6 +1,6 @@
 ### [Home](home)
-### API Documentation
 ***
+### API Documentation
 #### Setter
 + [Register Public Key](Register-Public-Key)
 + [Do Vote](Do-Vote)
