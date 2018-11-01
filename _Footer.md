@@ -1,0 +1,1 @@
+**All connections must be operated via HTTPS protocol.**
